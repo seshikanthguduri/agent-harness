@@ -1,6 +1,6 @@
 # The Harness: Guards, Plans, and Proof for Agent-Run Infrastructure Changes
 
-## Recruiter overview
+## Overview
 
 A working harness for letting AI agents make infrastructure changes safely:
 guard checks for Kubernetes manifests and Terraform plans that fail with the
