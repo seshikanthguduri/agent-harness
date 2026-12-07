@@ -1,0 +1,30 @@
+# The harness as merge request jobs: guards judge the change, tests judge
+# the harness. A guard failure prints its fix line in the job log.
+stages:
+  - check
+
+guards:manifests:
+  stage: check
+  image: python:3.12-slim
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+  script:
+    - pip install --quiet pyyaml
+    - python3 guards/check_manifests.py manifests/
+
+guards:terraform:
+  stage: check
+  image: python:3.12-slim
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+  script:
+    - terraform plan -out=plan.out
+    - terraform show -json plan.out > plan.json
+    - python3 guards/check_terraform.py plan.json
+
+harness:tests:
+  stage: check
+  image: python:3.12-slim
+  script:
+    - pip install --quiet pyyaml pytest
+    - python3 -m pytest tests/ -q
