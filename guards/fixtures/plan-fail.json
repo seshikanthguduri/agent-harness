@@ -1,0 +1,1 @@
+{"resource_changes":[{"address":"aws_db_instance.orders","change":{"actions":["delete","create"],"after":{"tags":{"Environment":"production","Owner":"platform"}}},"type":"aws_db_instance"},{"address":"aws_lambda_function.pricing","change":{"actions":["create"],"after":{"tags":{"Environment":"production"}}},"type":"aws_lambda_function"}]}

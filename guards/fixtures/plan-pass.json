@@ -1,0 +1,1 @@
+{"resource_changes":[{"address":"aws_eks_node_group.ci","change":{"actions":["update"],"after":{"tags":{"Environment":"production","Owner":"platform"}}},"type":"aws_eks_node_group"},{"address":"aws_s3_bucket.logs","change":{"actions":["create"],"after":{"tags":{"Environment":"production","Owner":"platform"}}},"type":"aws_s3_bucket"}]}
