@@ -1,0 +1,6 @@
+# Destroy allowlist for TF001.
+# One exact resource address per line. Adding an address here is the
+# decision that a destroy is intended; it belongs in the same diff as the
+# change that destroys it, so the decision is reviewed with the change.
+# Example:
+# aws_db_instance.legacy_reporting
