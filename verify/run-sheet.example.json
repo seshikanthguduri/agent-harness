@@ -1,0 +1,1 @@
+{"steps":[{"done_when":[{"check":"true passes","command":"true"},{"check":"false fails","command":"false"},{"check":"missing tool is unchecked","command":"definitely-not-a-real-command-xyz --check"}],"name":"verifier self-test","recover":"report the failing criterion and stop"}]}
