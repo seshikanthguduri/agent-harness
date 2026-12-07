@@ -36,7 +36,7 @@ Repo: `agent-harness` (public, MIT)
 - `plan/PLAN_TEMPLATE.md` — the plan file format: facts, decision ledger, steps with "done when", recovery column, open items.
 - `verify/verify.py` — post-change checker: runs the done-when checks, reports pass / fail / UNCHECKED distinctly.
 - `.gitlab-ci.yml` — guards as CI jobs on merge requests.
-- `docs/case-study.md` — recruiter-facing writeup in the case-study format: problem, options, recommendation, risks, validation with real captured output.
+- `docs/case-study.md` — reader-facing writeup in the case-study format: problem, options, recommendation, risks, validation with real captured output.
 - Tests for the guards (pass and fail fixtures), stdlib only where practical.
 
 Article (Medium, his format: generated header, section headings, diagrams with captions, free):
